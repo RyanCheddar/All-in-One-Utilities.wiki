@@ -1,0 +1,1 @@
+Welcome to the All-in-One Utilities documentation! Here you will find info on the shortcut [All-in-One Utilities](https://routinehub.co/shortcut/124) and you might even learn something about how to create your own shortcut!
