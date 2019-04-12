@@ -1,0 +1,1 @@
+[How to run an utility from your own shortcut](https://github.com/XPGamingYT/All-in-One-Utilities/wiki/How-to-run-an-utility-from-your-own-shortcut)
