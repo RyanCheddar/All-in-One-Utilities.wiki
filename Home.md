@@ -10,6 +10,8 @@ If you do not have the shortcut, here are links to downloads for All-in-One Util
 
 [If you want to submit feedback or report any issues, please press this hyperlink and it will direct you to the Issue page!](https://github.com/XPGamingYT/All-in-One-Utilities/issues/new/choose)
 
+Graphics made with [MediaKit](https://routinehub.co/shortcut/1911)
+
 Links to different sections of the documentation can be found at the bottom of all pages.
 
 
