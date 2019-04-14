@@ -5,40 +5,40 @@
 All-in-One Utilities by @XPGamingYT
 
 ## Utility Requests
-*Introduction
-*Utility IDs
-*How to "request" an utility
-*Shortcut Inputs
-*Dos and Don'ts
+*Introduction  
+*Utility IDs  
+*How to "request" an utility  
+*Shortcut Inputs  
+*Dos and Don'ts  
 
 ## SecureKit
-*Introduction
-*How to use
-*Dos and Don'ts
+*Introduction  
+*How to use  
+*Dos and Don'ts  
 
 ## File Vault
-*Introduction
-*Disclaimer
-*File formats
-*Requesting a file
-*How to handle passwords
-*Dos and Don'ts
+*Introduction  
+*Disclaimer  
+*File formats  
+*Requesting a file  
+*How to handle passwords  
+*Dos and Don'ts  
 
 ## Cronios Integration
-*Introduction
-*Connecting All-in-One Utilities to Cronios
-*Configurations
-*Dos and Don'ts
+*Introduction  
+*Connecting All-in-One Utilities to Cronios  
+*Configurations  
+*Dos and Don'ts  
 
 ## Scenarios
-*Introduction
-*Scenario files
-*How to create scenario
-*Managing scenarios
-*Requesting to run an scenario
-*Dos and Don'ts
+*Introduction  
+*Scenario files  
+*How to create scenario  
+*Managing scenarios  
+*Requesting to run an scenario  
+*Dos and Don'ts 
 
 ## Setup Assistant
-*Introduction
-*Respecting Setup Assistant
-*Dos and Don'ts
+*Introduction  
+*Respecting Setup Assistant  
+*Dos and Don'ts  
