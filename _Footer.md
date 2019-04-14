@@ -5,7 +5,7 @@
 All-in-One Utilities by @XPGamingYT
 
 ## Utility Requests
-* Introduction  
+* [Introduction](https://github.com/XPGamingYT/All-in-One-Utilities/wiki/Utility-Requests-%7C-Introduction)
 * Utility IDs  
 * How to "request" an utility  
 * Shortcut Inputs  
